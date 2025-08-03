@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Login - Love Theme</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+    <h2>💖 รหัสผ่านคือวันที่คุยกันวันแรก 💖</h2>
+    <input type="password" id="password" placeholder="รหัสผ่าน">
+    <button onclick="checkLogin()">เข้าสู่ระบบ</button>
+    <p id="errorMsg" class="error"></p>
+</div>
+
+<script>
+function checkLogin() {
+    const correctPassword = "18072568";
+    const inputPassword = document.getElementById("password").value;
+    const errorMsg = document.getElementById("errorMsg");
+
+    if (inputPassword === correctPassword) {
+        alert("ยินดีต้อนรับไอ่อ้วนนน! 💕");
+        window.location.href = "main.html"; 
+    } else {
+        errorMsg.textContent = "💔 ผิดอ่ะอ้วน 💔";
+    }
+}
+</script>
+
+</body>
+</html>

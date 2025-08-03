@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<title>ความทรงจำ</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff0f6;
+  color: #4b0033;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  background: linear-gradient(135deg, #ff6f91, #ff94a8);
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1.2px;
+  text-shadow: 1px 1px 5px #a32e4b;
+  position: relative;
+}
+.header::after {
+  content: "❤️";
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 28px;
+  animation: heartbeat 1.5s infinite;
+}
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0 40px 0;
+}
+
+.column {
+  flex: 0 0 28%;
+  background: #ffe6f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(255,105,180,0.2);
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  color: #800040;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.column:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(255,105,180,0.4);
+}
+.column h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 24px;
+  letter-spacing: 1px;
+  position: relative;
+}
+.column h3::before {
+  content: "💖 ";
+}
+.column h3 a {
+  color: #800040;
+  text-decoration: none;
+}
+.column h3 a:hover {
+  text-decoration: underline;
+}
+.column img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(255,105,180,0.3);
+  transition: transform 0.3s ease;
+}
+.column img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(255,105,180,0.5);
+}
+
+.footer {
+  background: #ffcee7;
+  padding: 30px 10px;
+  text-align: center;
+  border-radius: 15px 15px 0 0;
+  box-shadow: inset 0 0 30px #ffb6c1;
+}
+.footer iframe {
+  margin: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(255,105,180,0.4);
+  transition: box-shadow 0.3s ease;
+}
+.footer iframe:hover {
+  box-shadow: 0 8px 24px rgba(255,105,180,0.7);
+}
+
+@media (max-width: 900px) {
+  .column {
+    flex: 0 0 80%;
+    max-width: 80%;
+    margin: 15px auto;
+  }
+}
+@media (max-width: 600px) {
+  .header {
+    font-size: 26px;
+  }
+  .footer iframe {
+    width: 90%;
+    height: 180px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  ความทรงจำระหว่างเค้ากะอ้วน
+</div>
+
+<div class="row">
+  <!-- Column 1 -->
+  <div class="column">
+    <h3>ความประทับใจแรก</h3>
+    <a href="memo.html" aria-label="ไปยังความประทับใจแรก">
+      <img src="photos/p1.jfif" alt="ความประทับใจแรก" />
+    </a>
+  </div>
+
+  <!-- Column 2 -->
+  <div class="column">
+    <h3><a href="photos.html" aria-label="ไปยังรูปภาพ">รูปภาพ</a></h3>
+    <a href="photos.html" aria-label="ไปยังรูปภาพ">
+      <img src="photos/p2.jfif" alt="รูปภาพ" />
+    </a>
+  </div>
+
+  <!-- Column 3 -->
+  <div class="column">
+    <h3><a href="secret.html" aria-label="ไปยัง Secret">Secret</a></h3>
+    <a href="secret.html" aria-label="ไปยัง Secret">
+      <img src="photos/p3.jpg" alt="ความลับ" />
+    </a>
+  </div>
+</div>
+
+<div class="footer">
+  <iframe width="300" height="200" 
+    src="https://www.youtube.com/embed/N9bashij_7c" 
+    frameborder="0" allowfullscreen
+    title="วิดีโอให้ไอ่อ้วนน"></iframe>
+
+  <iframe width="300" height="200" 
+    src="https://www.youtube.com/embed/OYPiXBIgvJ8" 
+    frameborder="0" allowfullscreen
+    title="วิดีโอให้ไอ่อ้วนน"></iframe>
+
+  <iframe width="300" height="200" 
+    src="https://www.youtube.com/embed/kIvF81BRuPI" 
+    frameborder="0" allowfullscreen
+    title="วิดีโอให้ไอ่อ้วนน"></iframe>
+</div>
+
+</body>
+</html>

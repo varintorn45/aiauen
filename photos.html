@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ใส่รูปภาพให้กับเขา</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff0f6;
+    color: #4b0033;
+    margin: 0;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  header {
+    background: linear-gradient(135deg, #ff6f91, #ff94a8);
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    font-size: 1.8rem;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(255,105,180,0.5);
+  }
+  header a {
+    color: white;
+    text-decoration: none;
+    display: block;
+  }
+  header a:hover {
+    text-decoration: underline;
+  }
+
+  .photo-layer {
+    background: #ffe6f0;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(255,105,180,0.4);
+    max-width: 400px;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    margin-top: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  .photo-layer:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 18px 40px rgba(255,105,180,0.6);
+  }
+
+  .photo-layer img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255,105,180,0.5);
+    margin-bottom: 18px;
+    transition: transform 0.3s ease;
+  }
+  .photo-layer img:hover {
+    transform: scale(1.05);
+  }
+
+  .caption {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #a32e4b;
+    letter-spacing: 0.5px;
+  }
+
+  @media (max-width: 480px) {
+    body {
+      padding: 20px 10px;
+    }
+    .photo-layer {
+      max-width: 100%;
+      padding: 20px;
+    }
+    .caption {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="main.html">รูปภาพ</a>
+</header>
+
+<div class="photo-layer" aria-label="รูปภาพให้กับเขา">
+  <img src="photos/10.jpg" alt="รูปของเขา" />
+  <div class="caption">ไอ้อ้วนน่าร้ากกก 💖</div>
+</div>
+
+
+<footer>
+  "รูปน้อยมากอ่ะอ้วน"
+</footer>
+</body>
+</html>
